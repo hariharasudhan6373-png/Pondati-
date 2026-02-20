@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #ff758c, #ff7eb3);
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  padding-bottom: 40px;
+}
+
+.line {
+  background: rgba(255,255,255,0.15);
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.sorry {
+  background: rgba(0,0,0,0.2);
+  margin: 6px 0;
+  padding: 6px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>💖 I Love You Di En 💖</h1>
+
+<div class="container" id="content"></div>
+
+<script>
+const nicknames = [
+"Chellam 💖","Thangam 🥰","Uyire ❤️","Anbe 💕","Kannamma 😘","Azhagi 🌸","Vennila 🌙","Iniya 🍯","Pattu 🫶","Rasathi 👑",
+"Ammu 🤍","Thamarai 🌺","Mullai 🌼","Poongodi 🌷","Thenmozhi 🎶","Sundari 💃","Mayilu 🦚","Selvi 🌹","Ilavarasi 👸","Maharani 👑",
+"Idhaya Rani 💓","Devathai 😇","Kadhal Rani 💘","En Idhayam ❤️‍🔥","En Swasam 💞","En Uyir 🫀","Swasame 🌬️","Uyir Thuli 💧","Idhaya Devathai 👼","Kadhal Mazhai 🌧️",
+"En Vaanam ☁️","En Nila 🌕","Nenjin Rani 💗","Uyir Mozhi 📝","Thanga Rani 👑✨","Ponmagal 🌟","Perazhagi 💐","Roja 🌹","Malli 🌼","Alli 🌸",
+"Kuyil 🎵","Mayuri 🦚","Mazhai 🌦️","Venn Megham ☁️🤍","Nila Kutty 🌙💕","Poo Kutty 🌸💗","Honey Poo 🍯🌺","Panjumittai 🍭","Muthu 💎","Muthazhagi ✨",
+"Kani 🍒","Ilam Poo 🌷","Karumbu 🍬","Paal Azhagi 🤍🌸","Chella Kutty 🫶💕","Iniya Pattu 💝","Kanna Kutty 😍","Smile Queen 😊👑","Kadhal Chellam 💘💖","Thanga Silai 🗿💛",
+"Nenjukkul Nila 🌙❤️","Vizhiyin Azhagi 👀✨","Aasai Rani 💞👑","Kadhal Devathai 💕😇","Swasa Rani 🌬️👑","Nenjam ❤️","Idhayam 💓","Aasai Mugam 😊💘","Vaanavil 🌈","Minnal ⚡",
+"Thendral 🌬️","Senorita 💃💕","Azhagiya Nila 🌙✨","Punnagai Rani 😄👑","Idhaya Selvi 💗🌸","Anbu Thuli 💖💧","Uyir Selvi ❤️🌷","Vizhiyamma 👀💞","Poo Mazhai 🌸🌧️","Thanga Poo 🌺💛",
+"Roja Mugam 🌹😊","Vennila Devi 🌕👑","Iniya Mozhi 🎶💝","Kadhal Nila 🌙💘","Idhaya Thamarai 🌺❤️","Azhagiya Mayil 🦚✨","Selva Magal 🌟💕","Anbu Rani 💖👑","Uyir Magal ❤️🌸","Nila Devi 🌙👸",
+"Aasai Thuli 💞💧","Pattu Roja 🌹💝","Kadhal Vennila 🌙💖","Idhaya Poongodi 🌷❤️","Nenjin Selvi 💗🌺","Anbu Kuyil 🎵💖","Vaanam Magal ☁️💕","Thanga Devathai 💛😇","Azhagi Selvi 🌸👑","Vaazhkai ❤️‍🔥✨"
+];
+
+const container = document.getElementById("content");
+
+nicknames.forEach(name => {
+  const div = document.createElement("div");
+  div.className = "line";
+  div.innerHTML = "I love you di en " + name;
+  container.appendChild(div);
+});
+
+// Add Sorry 100 times
+for (let i = 1; i <= 100; i++) {
+  const div = document.createElement("div");
+  div.className = "sorry";
+  div.innerHTML = "Sorry ❤️ (" + i + ")";
+  container.appendChild(div);
+}
+</script>
+
+</body>
+</html>
